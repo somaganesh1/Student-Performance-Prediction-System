@@ -1,5 +1,7 @@
 # Student Academic Performance Analysis & Prediction System
+## Dashboard Preview
 
+![Student Performance Dashboard](dashboard.png)
 ## Project Overview
 This project uses Machine Learning to analyze student academic performance and predict whether a student is likely to Pass or Fail based on academic and other input features.
 
