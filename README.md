@@ -61,7 +61,7 @@ The dataset contains 1,000 student records with features such as:
 4. Install the required libraries:
 
 ```bash
-pip install streamlit pandas matplotlib scikit-learn joblib
+pip install -r requirements.txt
 ```
 
 5. Run the application:
